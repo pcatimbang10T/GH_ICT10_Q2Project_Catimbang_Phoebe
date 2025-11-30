@@ -1,0 +1,119 @@
+
+.navbar {
+  background-color: #34495e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.nav-links a:hover {
+  background-color: #2c3e50;
+}
+
+.nav-links a.active {
+  background-color: #B87C4C;
+  color: white;
+}
+
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.hero-section {
+    background-color: #8b2f2f;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about-section {
+    background-color: #efe0dc;
+    padding: 60px 40px;
+    color: #333;
+}
+
+body {
+    font-family: "Times New Roman", sans-serif;
+    background-color: #f5e9d4;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+
+.form-box {
+    background: white;
+    border-radius: 15px;
+    width: 320px;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+input {
+    width: 90%;
+    margin: 5px 0;
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+button {
+    background-color: #B87C4C;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #B87C4C;
+}
+
+.output-box {
+    background-color: #fff8e1;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 10px;
+    width: 360px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h2, p {
+    text-align: center;
+}
+
+.btn:hover {
+    background: #B87C4C;
+}
+
+#output {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #F7F1DE; 
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    animation: fadeIn 0.3s ease-in-out;
+}
